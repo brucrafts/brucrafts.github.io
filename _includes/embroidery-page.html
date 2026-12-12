@@ -14,36 +14,51 @@
         <span class="pattern-folder-chevron" aria-hidden="true">⌄</span>
       </summary>
       <div class="pattern-folder-content">
-        <details class="pattern-project" open>
-          <summary class="pattern-project-title">
-            <span aria-hidden="true">📁</span>
-            <span>{{ copy.embroidery.project_title }}</span>
-            <span class="pattern-folder-chevron" aria-hidden="true">⌄</span>
-          </summary>
+        <article class="pattern-project">
+          <h3 class="pattern-project-title">{{ copy.embroidery.link_project_title }}</h3>
           <div class="pattern-project-content">
             <figure class="pattern-preview">
-              <img src="{{ '/assets/patterns/the-legend-of-zelda/Link - Ocarina of time/link-ocarina-of-time-preview.png' | relative_url }}" alt="{{ copy.embroidery.preview_alt | escape }}" width="369" height="735" loading="lazy" decoding="async">
+              <img src="{{ '/assets/patterns/the-legend-of-zelda/link-ocarina-of-time.png' | relative_url }}" alt="{{ copy.embroidery.link_preview_alt | escape }}" width="768" height="1182" loading="lazy" decoding="async">
               <figcaption>{{ copy.embroidery.preview_caption }}</figcaption>
             </figure>
             <div class="pattern-downloads">
-              <p>{{ copy.embroidery.download_prompt }}</p>
+              <a class="pattern-image-download" href="{{ '/assets/patterns/the-legend-of-zelda/link-ocarina-of-time.png' | relative_url }}" download>
+                <span aria-hidden="true">⬇</span>
+                <span>{{ copy.embroidery.image_download }}</span>
+              </a>
+              <p class="pattern-details-title">{{ copy.embroidery.pdf_prompt }}</p>
               <ul class="pattern-files">
                 <li>
-                  <a href="{{ '/assets/patterns/the-legend-of-zelda/Link - Ocarina of time/link-ocarina-of-time-pt-br.pdf' | relative_url }}" download hreflang="pt-BR">
-                    <span aria-hidden="true">🇧🇷</span>
+                  <a href="{{ '/assets/patterns/the-legend-of-zelda/link-ocarina-of-time-pt-br.pdf' | relative_url }}" download hreflang="pt-BR">
+                    <span aria-hidden="true">📄</span>
                     <span>{{ copy.embroidery.pattern_pt }}</span>
                   </a>
                 </li>
                 <li>
-                  <a href="{{ '/assets/patterns/the-legend-of-zelda/Link - Ocarina of time/link-ocarina-of-time-en.pdf' | relative_url }}" download hreflang="en">
-                    <span aria-hidden="true">🇺🇸</span>
+                  <a href="{{ '/assets/patterns/the-legend-of-zelda/link-ocarina-of-time-en.pdf' | relative_url }}" download hreflang="en">
+                    <span aria-hidden="true">📄</span>
                     <span>{{ copy.embroidery.pattern_en }}</span>
                   </a>
                 </li>
               </ul>
             </div>
           </div>
-        </details>
+        </article>
+        <article class="pattern-project">
+          <h3 class="pattern-project-title">{{ copy.embroidery.items_project_title }}</h3>
+          <div class="pattern-project-content">
+            <figure class="pattern-preview">
+              <img src="{{ '/assets/patterns/the-legend-of-zelda/itens-ocarina-of-time.png' | relative_url }}" alt="{{ copy.embroidery.items_preview_alt | escape }}" width="1406" height="768" loading="lazy" decoding="async">
+              <figcaption>{{ copy.embroidery.preview_caption }}</figcaption>
+            </figure>
+            <div class="pattern-downloads">
+              <a class="pattern-image-download" href="{{ '/assets/patterns/the-legend-of-zelda/itens-ocarina-of-time.png' | relative_url }}" download>
+                <span aria-hidden="true">⬇</span>
+                <span>{{ copy.embroidery.image_download }}</span>
+              </a>
+            </div>
+          </div>
+        </article>
       </div>
     </details>
   </section>
