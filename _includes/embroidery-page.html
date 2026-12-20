@@ -61,5 +61,29 @@
         </article>
       </div>
     </details>
+    <details class="pattern-folder" open>
+      <summary class="pattern-folder-title">
+        <span aria-hidden="true">📁</span>
+        <span>{{ copy.embroidery.hollow_knight_folder_title }}</span>
+        <span class="pattern-folder-chevron" aria-hidden="true">⌄</span>
+      </summary>
+      <div class="pattern-folder-content">
+        <article class="pattern-project">
+          <h3 class="pattern-project-title">{{ copy.embroidery.hornet_project_title }}</h3>
+          <div class="pattern-project-content">
+            <figure class="pattern-preview">
+              <img src="{{ '/assets/patterns/hollow-knight/hornet.png' | relative_url }}" alt="{{ copy.embroidery.hornet_preview_alt | escape }}" width="768" height="924" loading="lazy" decoding="async">
+              <figcaption>{{ copy.embroidery.preview_caption }}</figcaption>
+            </figure>
+            <div class="pattern-downloads">
+              <a class="pattern-image-download" href="{{ '/assets/patterns/hollow-knight/hornet.png' | relative_url }}" download>
+                <span aria-hidden="true">⬇</span>
+                <span>{{ copy.embroidery.image_download }}</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </details>
   </section>
 </section>
